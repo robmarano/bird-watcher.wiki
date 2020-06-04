@@ -3,6 +3,8 @@
 # Outcome
 An MVP solution that will allow me to know the types of birds that visit my bird feeder in my yard.
 
+![Design Drawing](https://github.com/robmarano/bird-watcher/blob/master/wiki/images/design.jpg)
+
 # User Stories
 
 ## Hardware and Sensor(s)
