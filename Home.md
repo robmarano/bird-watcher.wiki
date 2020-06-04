@@ -1,0 +1,3 @@
+Welcome to the bird-watcher wiki!
+
+This project is used as a guide for the Summer 2020 NYU SPS Python Diploma Course. Each week we will update this project and its code and Kanban board to demonstrate how to use agile software development in order to realize an MVP/outcome desired.
