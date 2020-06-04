@@ -30,3 +30,16 @@ An MVP solution that will allow me to know the types of birds that visit my bird
 **Given** a simple browser,
 **When** user logs in,
 **Then** results are shown.
+
+## Computer Vision Machine Learning
+**User Story Title**: CV Analysis of Bird Images
+**Priority**: [TBD3]
+**Level of Effort (LOE) Estimate**: [TBD3loe]
+
+**As a software engineer**, **I want** to analyze all the bird images and build an inference model,
+**So that I** can identity which bird type has visited the bird feeder.
+
+**AC**
+**Given** set of bird images,
+**When** motion is detected at the bird feeder,
+**Then** the type of visiting bird is identified.
