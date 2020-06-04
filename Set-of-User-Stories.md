@@ -1,0 +1,32 @@
+# Set of user stories to achieve MVP1
+
+# Outcome
+An MVP solution that will allow me to know the types of birds that visit my bird feeder in my yard.
+
+# User Stories
+
+## Hardware and Sensor(s)
+**User Story Title**: Sensor(s) used to capture data about the bird's look and sound
+**Priority**: [TBD1]
+**Level of Effort (LOE) Estimate**: [TBD1loe]
+
+**As a hardware engineer**, **I want** to purchase and setup a cost-effective set of sensors and compute hardware to at least take video or intervaled images of the bird feeder's land pad for the birds,
+**So that I** can have data from which to analyze and determine visiting bird.
+
+**AC**
+**Given** low-cost and quick to setup needs,
+**When** installed,
+**Then** video or pictures are sent to a server to be analyzed.
+
+## Web App
+**User Story Title**: Results presented in a secure web app
+**Priority**: [TBD2]
+**Level of Effort (LOE) Estimate**: [TBD2loe]
+
+**As a software engineer**, **I want** to present the results of the analysis in a simple web app (name/picture of bird type, frequency of visits, etc,
+**So that I** can have data from which to analyze and determine visiting bird.
+
+**AC**
+**Given** a simple browser,
+**When** user logs in,
+**Then** results are shown.
