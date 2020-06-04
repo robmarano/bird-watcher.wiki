@@ -23,7 +23,3 @@ Therefore, we will have 10 sprints within which to work.
 ## Sprint 9
 
 ## Sprint 10
-
-
-
-## Sprint 1
