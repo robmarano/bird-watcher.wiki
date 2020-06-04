@@ -17,6 +17,12 @@ An MVP solution that will allow me to know the types of birds that visit my bird
 **Given** low-cost and quick to setup needs,
 **When** installed,
 **Then** video or pictures are sent to a server to be analyzed.
+### Sub-tasks
+* Procure edge PC
+* Procure camera
+* Set up PC and Camera
+* Connect PC to the cloud
+...
 
 ## Web App
 **User Story Title**: Results presented in a secure web app
