@@ -9,16 +9,22 @@ An MVP solution that will allow me to know the types of birds that visit my bird
 
 ## Hardware and Sensor(s)
 **User Story Title**: Sensor(s) used to capture data about the bird's look and sound
+
 **Priority**: [TBD1]
+
 **Level of Effort (LOE) Estimate**: [TBD1loe]
 
 **As a hardware engineer**, **I want** to purchase and setup a cost-effective set of sensors and compute hardware to at least take video or intervaled images of the bird feeder's land pad for the birds,
 **So that I** can have data from which to analyze and determine visiting bird.
 
 **AC**
+
 **Given** low-cost and quick to setup needs,
+
 **When** installed,
+
 **Then** video or pictures are sent to a server to be analyzed.
+
 ### Sub-tasks
 * Procure edge PC
 * Procure camera
