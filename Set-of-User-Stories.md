@@ -34,15 +34,21 @@ An MVP solution that will allow me to know the types of birds that visit my bird
 
 ## Web App
 **User Story Title**: Results presented in a secure web app
+
 **Priority**: [TBD2]
+
 **Level of Effort (LOE) Estimate**: [TBD2loe]
 
 **As a software engineer**, **I want** to present the results of the analysis in a simple web app (name/picture of bird type, frequency of visits, etc,
+
 **So that I** can have data from which to analyze and determine visiting bird.
 
 **AC**
+
 **Given** a simple browser,
+
 **When** user logs in,
+
 **Then** results are shown.
 
 # Subtasks
@@ -53,13 +59,19 @@ An MVP solution that will allow me to know the types of birds that visit my bird
 
 ## Computer Vision Machine Learning
 **User Story Title**: CV Analysis of Bird Images
+
 **Priority**: [TBD3]
+
 **Level of Effort (LOE) Estimate**: [TBD3loe]
 
 **As a software engineer**, **I want** to analyze all the bird images and build an inference model,
 **So that I** can identity which bird type has visited the bird feeder.
 
 **AC**
+
 **Given** set of bird images,
+
 **When** motion is detected at the bird feeder,
+
 **Then** the type of visiting bird is identified.
+
