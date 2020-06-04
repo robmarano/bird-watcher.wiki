@@ -22,7 +22,7 @@ An MVP solution that will allow me to know the types of birds that visit my bird
 * Procure camera
 * Set up PC and Camera
 * Connect PC to the cloud
-...
+* ...
 
 ## Web App
 **User Story Title**: Results presented in a secure web app
@@ -36,6 +36,12 @@ An MVP solution that will allow me to know the types of birds that visit my bird
 **Given** a simple browser,
 **When** user logs in,
 **Then** results are shown.
+
+# Subtasks
+* Decide which client-side MVC system to use (React, Angular, etc)
+* Create initial web app project
+* Add simple user authentication to project
+* ...
 
 ## Computer Vision Machine Learning
 **User Story Title**: CV Analysis of Bird Images
