@@ -5,7 +5,11 @@ An MVP solution that will allow me to know the types of birds that visit my bird
 
 ![Design Drawing](https://github.com/robmarano/bird-watcher/blob/master/wiki/images/design.jpg)
 
-# User Stories
+# Set of User Stories
+
+[[BIRD-010] - Setup basic SPA web site](https://github.com/robmarano/bird-watcher/wiki/%5BBIRD-010%5D---Setup-basic-SPA-web-site)
+
+# Details
 
 ## Hardware and Sensor(s)
 **User Story Title**: Sensor(s) used to capture data about the bird's look and sound
